@@ -1,0 +1,488 @@
+{
+  "version": 1,
+  "name": "hypixel",
+  "savedAt": 1796040741919,
+  "watermark": {
+    "posX": 4.0,
+    "posY": 4.0
+  },
+  "targetHud": {
+    "posX": 404.44342,
+    "posY": 320.74
+  },
+  "sessionInfo": {
+    "posX": 4.0,
+    "posY": 26.0
+  },
+  "mediaInfo": {
+    "posX": 4.0,
+    "posY": 124.0
+  },
+  "modules": {
+    "Arraylist": {
+      "enabled": true,
+      "key": 0,
+      "hidden": false,
+      "settings": {
+        "Gradient": "PRESETS",
+        "Preset": "GLACIER",
+        "Custom Start": {
+          "r": 86,
+          "g": 151,
+          "b": 235,
+          "a": 255,
+          "argb": -11102229,
+          "hex": "#FF5697EB"
+        },
+        "Custom End": {
+          "r": 230,
+          "g": 241,
+          "b": 255,
+          "a": 255,
+          "argb": -1641985,
+          "hex": "#FFE6F1FF"
+        },
+        "Font": true,
+        "Borders": [
+          "LEFT",
+          "RIGHT",
+          "TOP",
+          "BOTTOM",
+          "IN_BETWEEN"
+        ],
+        "Background": true,
+        "Round Mode": "OUTER",
+        "Round Radius": 2.5,
+        "Row Gap": 0,
+        "Opacity": 135,
+        "Color Offset": 160,
+        "Color Speed": 3600,
+        "Casing Mode": "DEFAULT",
+        "Suffix Mode": "BRACKET",
+        "Hide Render": false,
+        "Font Height": 2,
+        "X Offset": 2,
+        "Y Offset": 2,
+        "Sync Bloom": false,
+        "Hide Module": false
+      }
+    },
+    "Watermark": {
+      "enabled": true,
+      "key": 0,
+      "hidden": true,
+      "settings": {
+        "Size": 1.0,
+        "Gradient": "PRESETS",
+        "Preset": "GLACIER",
+        "Custom Start": {
+          "r": 86,
+          "g": 151,
+          "b": 235,
+          "a": 255,
+          "argb": -11102229,
+          "hex": "#FF5697EB"
+        },
+        "Custom End": {
+          "r": 230,
+          "g": 241,
+          "b": 255,
+          "a": 255,
+          "argb": -1641985,
+          "hex": "#FFE6F1FF"
+        },
+        "Color Speed": 3600,
+        "Font": true,
+        "Border": true,
+        "Border Width": 0.85,
+        "Round Radius": 3.0,
+        "Opacity": 175,
+        "Hide Module": true
+      }
+    },
+    "TargetHUD": {
+      "enabled": true,
+      "key": 0,
+      "hidden": true,
+      "settings": {
+        "Size": 1.0,
+        "Gradient": "PRESETS",
+        "Preset": "GLACIER",
+        "Custom Start": {
+          "r": 86,
+          "g": 151,
+          "b": 235,
+          "a": 255,
+          "argb": -11102229,
+          "hex": "#FF5697EB"
+        },
+        "Custom End": {
+          "r": 230,
+          "g": 241,
+          "b": 255,
+          "a": 255,
+          "argb": -1641985,
+          "hex": "#FFE6F1FF"
+        },
+        "Color Speed": 3600,
+        "Font": true,
+        "Border": true,
+        "Border Width": 0.85,
+        "Round Radius": 3.0,
+        "Opacity": 175,
+        "Keep Time": 4.5,
+        "Hide Module": true
+      }
+    },
+    "SessionInfo": {
+      "enabled": true,
+      "key": 0,
+      "hidden": true,
+      "settings": {
+        "Size": 1.0,
+        "Gradient": "PRESETS",
+        "Preset": "GLACIER",
+        "Custom Start": {
+          "r": 86,
+          "g": 151,
+          "b": 235,
+          "a": 255,
+          "argb": -11102229,
+          "hex": "#FF5697EB"
+        },
+        "Custom End": {
+          "r": 230,
+          "g": 241,
+          "b": 255,
+          "a": 255,
+          "argb": -1641985,
+          "hex": "#FFE6F1FF"
+        },
+        "Color Speed": 3600,
+        "Font": true,
+        "Border": true,
+        "Border Width": 0.85,
+        "Round Radius": 3.0,
+        "Opacity": 175,
+        "Hide Module": true
+      }
+    },
+    "MediaInfo": {
+      "enabled": true,
+      "key": 0,
+      "hidden": true,
+      "settings": {
+        "Size": 1.0,
+        "Gradient": "PRESETS",
+        "Preset": "GLACIER",
+        "Custom Start": {
+          "r": 86,
+          "g": 151,
+          "b": 235,
+          "a": 255,
+          "argb": -11102229,
+          "hex": "#FF5697EB"
+        },
+        "Custom End": {
+          "r": 230,
+          "g": 241,
+          "b": 255,
+          "a": 255,
+          "argb": -1641985,
+          "hex": "#FFE6F1FF"
+        },
+        "Color Speed": 3600,
+        "Font": true,
+        "Border": true,
+        "Border Width": 0.85,
+        "Round Radius": 3.0,
+        "Opacity": 175,
+        "Cover": true,
+        "Lyrics": true,
+        "Progress": true,
+        "Hide Paused": false,
+        "Show Idle": true,
+        "Hide Module": true
+      }
+    },
+    "Fullbright": {
+      "enabled": true,
+      "key": 0,
+      "hidden": false,
+      "settings": {
+        "Mode": "GAMMA",
+        "Hide Module": false
+      }
+    },
+    "ESP": {
+      "enabled": true,
+      "key": 0,
+      "hidden": false,
+      "settings": {
+        "Mode": "TWO_D",
+        "Players": true,
+        "Mobs": false,
+        "Animals": false,
+        "Health Bar": true,
+        "Invisibles": false,
+        "Color Mode": "HUD",
+        "Color": {
+          "r": 114,
+          "g": 181,
+          "b": 255,
+          "a": 255,
+          "argb": -9259521,
+          "hex": "#FF72B5FF"
+        },
+        "Hide Module": false
+      }
+    },
+    "Chest ESP": {
+      "enabled": true,
+      "key": 0,
+      "hidden": false,
+      "settings": {
+        "Mode": "BOTH",
+        "Normal Chests": true,
+        "Trapped Chests": true,
+        "Ender Chests": true,
+        "HUD Gradient": false,
+        "Chest Color": {
+          "r": 255,
+          "g": 190,
+          "b": 92,
+          "a": 255,
+          "argb": -16804,
+          "hex": "#FFFFBE5C"
+        },
+        "Trapped Color": {
+          "r": 255,
+          "g": 92,
+          "b": 92,
+          "a": 255,
+          "argb": -41892,
+          "hex": "#FFFF5C5C"
+        },
+        "Ender Color": {
+          "r": 172,
+          "g": 108,
+          "b": 255,
+          "a": 255,
+          "argb": -5477121,
+          "hex": "#FFAC6CFF"
+        },
+        "Fill Opacity": 55,
+        "Line Width": 1.75,
+        "Distance Fade": false,
+        "Max Range": 96,
+        "Hide Module": false
+      }
+    },
+    "Item Physics": {
+      "enabled": true,
+      "key": 0,
+      "hidden": false,
+      "settings": {
+        "Rotation Speed": 1.0,
+        "Random Yaw": true,
+        "Hide Module": false
+      }
+    },
+    "Animations": {
+      "enabled": true,
+      "key": 0,
+      "hidden": false,
+      "settings": {
+        "Sword block": true,
+        "Block style": "V1_7",
+        "Swing while using": true,
+        "Hide Module": false
+      }
+    },
+    "Freelook": {
+      "enabled": false,
+      "key": 33,
+      "hidden": false,
+      "settings": {
+        "Activation": "HOLD",
+        "Third Person": true,
+        "Clamp Pitch": true,
+        "Sensitivity": 1.0,
+        "Hide Module": false
+      }
+    },
+    "Sprint": {
+      "enabled": true,
+      "key": 0,
+      "hidden": false,
+      "settings": {
+        "Mode": "NORMAL",
+        "Hide Module": false
+      }
+    },
+    "Movement Fix": {
+      "enabled": true,
+      "key": 0,
+      "hidden": false,
+      "settings": {
+        "Mode": "NORMAL",
+        "Packet only": false,
+        "Hide Module": false
+      }
+    },
+    "KillAura": {
+      "enabled": false,
+      "key": 37,
+      "hidden": false,
+      "settings": {
+        "Rotation model": "INSTANT",
+        "Max angle": 90.0,
+        "Mode": "SWITCH",
+        "Require weapon": false,
+        "Require attack key": false,
+        "Attack CPS min": 10.0,
+        "Attack CPS max": 10.0,
+        "Rotation range": 5.0,
+        "Targets": [
+          "PLAYERS",
+          "TEAMMATES"
+        ],
+        "FOV": 180.0,
+        "Override raycast": false,
+        "Autoblock": true,
+        "Block mode": "FULL",
+        "Block range": 3.0,
+        "Block require attack key": false,
+        "Optimal timing": true,
+        "Blink": false,
+        "Hold right click": true,
+        "Allow swinging": true,
+        "Hide Module": false
+      }
+    },
+    "Velocity": {
+      "enabled": true,
+      "key": 0,
+      "hidden": false,
+      "settings": {
+        "Mode": "HYPIXEL",
+        "Delay Ticks": 0,
+        "Horizontal": 0.0,
+        "Vertical": 100.0,
+        "Hide Module": false
+      }
+    },
+    "Scaffold": {
+      "enabled": false,
+      "key": 48,
+      "hidden": false,
+      "settings": {
+        "Rotation model": "INSTANT",
+        "Max angle": 90.0,
+        "Interact CPS min": 10.0,
+        "Interact CPS max": 10.0,
+        "Mode": "VANILLA",
+        "Cancel rotation air ticks": 0.0,
+        "Place air tick": 1.0,
+        "Switch mode": "HOTBAR",
+        "Swing mode": "CLIENT",
+        "Tower": false,
+        "Snap rotations": false,
+        "Override raycast": false,
+        "Same Y": true,
+        "Auto jump": true,
+        "Block overlay": true,
+        "Hide Module": false
+      }
+    },
+    "Anti Bot": {
+      "enabled": true,
+      "key": 0,
+      "hidden": false,
+      "settings": {
+        "Not in tab": true,
+        "Invalid name": true,
+        "Hide Module": false
+      }
+    },
+    "InvManager": {
+      "enabled": false,
+      "key": 23,
+      "hidden": false,
+      "settings": {
+        "Clean": true,
+        "AutoSort": true,
+        "Prefer knockback swords": false,
+        "AutoArmor": true,
+        "Separate armor actions": false,
+        "Close chest": false,
+        "Close inventory": true,
+        "Disable in lobby": true,
+        "Auto armor": 1.0,
+        "Chest stealer": -1.0,
+        "Steal from custom chests": false,
+        "Inventory cleaner": 1.0,
+        "Clean key": 0,
+        "Auto sort mode": 0.0,
+        "Auto sort": 1.0,
+        "Sword slot": 1.0,
+        "Blocks slot": 2.0,
+        "Golden apple slot": 4.0,
+        "Projectile slot": 5.0,
+        "Speed potion slot": 7.0,
+        "Pearl slot": 9.0,
+        "Target CPS": 10.0,
+        "Disable when complete": false,
+        "Stack items": false,
+        "Items": [],
+        "Hide Module": false
+      }
+    },
+    "Chest Stealer": {
+      "enabled": false,
+      "key": 23,
+      "hidden": false,
+      "settings": {
+        "Instant": false,
+        "Steal Delay": 0.0,
+        "Min Delay": 5.0,
+        "Max Delay": 5.0,
+        "Steal Trash Items": false,
+        "Auto Close": true,
+        "Close Delay": 150.0,
+        "Auto Disable": false,
+        "Distance Scaling": false,
+        "Distance Multiplier": 15.0,
+        "Position Scaling": false,
+        "Position Multiplier": 5.0,
+        "Miss Click": false,
+        "Miss Click Chance": 15.0,
+        "Miss Recovery Min": 80.0,
+        "Miss Recovery Max": 220.0,
+        "Upgrade Only": true,
+        "Slot Distance Scaling": false,
+        "Slot Distance Multiplier": 3.0,
+        "Debug": false,
+        "Hide Module": false
+      }
+    },
+    "Click GUI": {
+      "enabled": false,
+      "key": 54,
+      "hidden": false,
+      "settings": {
+        "Ambient Color": {
+          "r": 255,
+          "g": 46,
+          "b": 83,
+          "a": 255,
+          "argb": -53677,
+          "hex": "#FFFF2E53"
+        },
+        "ClickGUIMode": "DROPDOWN",
+        "Outline": false,
+        "Hide Module": false
+      }
+    }
+  }
+}
